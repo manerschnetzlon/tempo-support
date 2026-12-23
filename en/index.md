@@ -12,6 +12,12 @@ Welcome to the Tempo support page.
 
 Tempo is an interval training timer designed to help you organize and manage your workouts.
 
+<p class="app-store-badge">
+  <a href="https://apps.apple.com/app/tempo-interval-timer/id6845025187">
+    <img src="{{ '/assets/app-store-badge-en.svg' | relative_url }}" alt="Download on the App Store" height="48">
+  </a>
+</p>
+
 ## Need help?
 
 For questions, suggestions or to report a problem with the Tempo app, you can contact us by email:

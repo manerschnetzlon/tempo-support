@@ -188,6 +188,25 @@ a:hover {
   margin-bottom: 8px;
 }
 
+.content .app-store-badge {
+  margin: 26px 0 8px;
+}
+
+.app-store-badge a {
+  display: inline-block;
+}
+
+.app-store-badge a:hover {
+  opacity: 0.85;
+  text-decoration: none;
+}
+
+.app-store-badge img {
+  display: block;
+  height: 48px;
+  width: auto;
+}
+
 .content hr {
   margin: 35px 0;
   border: 0;

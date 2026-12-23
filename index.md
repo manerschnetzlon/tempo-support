@@ -10,6 +10,12 @@ page_key: home
 
 Bienvenue sur la page d'assistance de Tempo, votre minuteur d'entraînement fractionné.
 
+<p class="app-store-badge">
+  <a href="https://apps.apple.com/fr/app/tempo-interval-timer/id6845025187">
+    <img src="{{ '/assets/app-store-badge-fr.svg' | relative_url }}" alt="Télécharger dans l'App Store" height="48">
+  </a>
+</p>
+
 ## Besoin d'aide ?
 
 Pour toute question, suggestion ou signalement de problème concernant l'application Tempo, vous pouvez nous contacter par e-mail :
